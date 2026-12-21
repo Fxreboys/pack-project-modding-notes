@@ -12,13 +12,29 @@ body {
 }
 
 .SportsPack {
-    color: #6187e0;
+    color: #78bae8;
 }
 
 .PartyPack {
-    color: #eeb05b;
+    color: #e4973e;
 }
 
 .HealthPack {
-    color: #92cd5e;
+    color: #99c256;
+}
+
+.Sports2 {
+    color: #4c8cca;
+}
+
+.Doubles {
+    color: var(--text-color);
+}
+
+.PartyPlus {
+    color: #ce4789;
+}
+
+.Chanpon {
+    color: #d55534;
 }
