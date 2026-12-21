@@ -4,7 +4,7 @@ body {
 }
 
 .Home {
-    color: var(--base-color);
+    color: var(--text-color);
 }
 
 .Common {
