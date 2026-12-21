@@ -1,0 +1,12 @@
+body {
+    background-color: var(--base-color);
+    font-family: Arial;
+}
+
+.Home {
+    color: var(--base-color);
+}
+
+.SportsPack {
+    color: blue;
+}
