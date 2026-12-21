@@ -33,7 +33,9 @@ body {
 }
 
 .Doubles {
-    color: var(--text-color);
+    background: linear-gradient(to right, #78bae8, #4c8cca);
+      background-clip: text;
+      color: transparent;
 }
 
 .PartyPlus {
