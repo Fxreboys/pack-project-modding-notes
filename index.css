@@ -11,6 +11,11 @@ body {
     color: #6e6e6e;
 }
 
+.CommonTitle {
+    margin-left: 50px;
+    margin-top: -18px;
+}
+
 .SportsPack {
     color: #78bae8;
 }
