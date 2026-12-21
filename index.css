@@ -7,6 +7,18 @@ body {
     color: var(--base-color);
 }
 
+.Common {
+    color: #6e6e6e;
+}
+
 .SportsPack {
-    color: blue;
+    color: #6187e0;
+}
+
+.PartyPack {
+    color: #eeb05b;
+}
+
+.HealthPack {
+    color: #92cd5e;
 }
