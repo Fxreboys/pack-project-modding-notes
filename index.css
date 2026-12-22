@@ -38,8 +38,22 @@ body {
     color: #99c256;
 }
 
+.WiiFit {
+    margin-left: 185px;
+    margin-top: -18px;
+}
+
 .Sports2 {
     color: #4c8cca;
+}
+
+.WiiSportsResort {
+    margin-left: 255px;
+    margin-top: -18px;
+}
+
+.ExtraBalance {
+    color: #99c256;
 }
 
 .Doubles {
