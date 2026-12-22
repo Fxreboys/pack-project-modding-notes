@@ -13,7 +13,7 @@ body {
 
 .CommonTitle {
     margin-left: 50px;
-    margin-top: -18px;
+    margin-top: 0px;
 }
 
 .SportsPack {
@@ -22,7 +22,7 @@ body {
 
 .WiiSports {
     margin-left: 100px;
-    margin-top: -18px;
+    margin-top: 0px;
 }
 
 .PartyPack {
@@ -31,7 +31,7 @@ body {
 
 .WiiPlay {
     margin-left: 150px;
-    margin-top: -18px;
+    margin-top: 0px;
 }
 
 .HealthPack {
