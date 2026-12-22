@@ -88,6 +88,12 @@ body {
 }
 
 .WiiPlayMotion {
-    margin-left: 785px;
+    margin-left: 780px;
     margin-top: -18px;
+}
+
+.Preview {
+    width: 480px;
+    height: auto;
+    border-radius: 15px; 
 }
