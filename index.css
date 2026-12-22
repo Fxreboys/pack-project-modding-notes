@@ -5,7 +5,6 @@ body {
 
 .Home {
     color: var(--text-color);
-    margin-top: -18px;
 }
 
 .Common {
@@ -13,7 +12,7 @@ body {
 }
 
 .CommonTitle {
-    margin-left: 50px;
+    margin-left: 5px;
     margin-top: -18px;
 }
 
@@ -22,7 +21,7 @@ body {
 }
 
 .WiiSports {
-    margin-left: 65px;
+    margin-left: 75px;
     margin-top: -18px;
 }
 
@@ -31,7 +30,7 @@ body {
 }
 
 .WiiPlay {
-    margin-left: 100px;
+    margin-left: 150px;
     margin-top: -18px;
 }
 
