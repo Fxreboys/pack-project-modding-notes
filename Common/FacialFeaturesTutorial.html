@@ -1,7 +1,7 @@
 <html>
     <head>
-        <title>Guest Mii Tutorial</title>
-        <link rel="stylesheet" href="GuestMiiTutorial.css">
+        <title>Facial Features Tutorial</title>
+        <link rel="stylesheet" href="FacialFeaturesTutorial.css">
         <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
     </head>
     <body>
@@ -36,18 +36,42 @@
         <a href="WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
         </div>
         </button>
-        <h1>How To Edit Guest Miis</h1>
-        <p>Mii files for Guest Miis will be stored in the main.dol file of the game you’re editing them in.</p>
-        <p>This only works for Dolphin, as of now.</p>
+        <h1>How to Edit Mii Facial Features</h1>
+        <p>Mii facial feature files will usually be stored in the “___Kokeshi” or “rfl” folder.</p>
+        <p>If you haven’t already, download RFL_Res.dat Editor from this <a href="https://docs.google.com/document/u/0/d/1zsRgk2wSosPvZWnb95B3nZDMIr6x53CEwg0yB_3beNs/edit">google doc</a>, as they will be important in this tutorial.</p>
         <ol>
-            <li>Locate the Guest Mii you want to edit using your choice of hex editor, I'm using HxD. (they will start with “no name”). Guest Miis are ordered A-F in the file.</li>
-            <p><img class="IMGTutorial" src="../img/common/guestmii1.png"></p>
-            <li>Get the Mii file that you want to change to and insert it into your hex editor. Press Ctrl+A to select everything and Ctrl+C to copy everything. Switch to the Mii file you want to edit and press Ctrl+V to overwrite the data.</li>
-            <p><img class="IMGTutorial" src="../img/common/guestmii2.png"></p>
-            <p><img class="IMGTutorial" src="../img/common/guestmii3.png"></p>
-            <li>Save the main.dol file.</li>
-            <li>Load the game and your mii should load in. <em>(Note: the Mii name will not show up as they are stored in the message.bmg file)</em></li>
+            <li>Extract the common.carc in the folder and locate the file named “RFL_Res.dat”.</li>
+            <li>Open the file in RFL_Res.dat Editor. .</li>
+            <p><img class="IMGTutorial" src="../img/common/facialfeatures1.png"></p>
+            <ul>
+                <li>Section 1 are the Beard models.</li>
+                <li>Section 2 are the Eye textures.</li>
+                <li>Section 3 are the Eyebrow textures.</li>
+                <li>Section 4 are the Face models.</li>
+                <li>Section 5 are Face textures. (Makeup/Freckles)</li>
+                <li>Section 6 are the Forehead models.</li>
+                <li>Section 7 is the Glasses model.</li>
+                <li>Section 8 are the Glasses textures.</li>
+                <li>Section 9 are the Hair models.</li>
+                <li>Section 10 are the Face Mask models. (Makeup/Freckles)</li>
+                <li>Section 11 are the Mole textures.</li>
+                <li>Section 12 are the Mouth textures.</li>
+                <li>Section 13 are the Mustache textures.</li>
+                <li>Section 14 are the Nose models.</li>
+                <li>Section 15 are the Nose Line models.</li>
+                <li>Section 16 are the Nose textures.</li>
+                <li>Section 17 are the Cap models.</li>
+                <li>Section 18 are the Cap textures.</li>
+            </ul>
+            <h3>How to edit textures</h3>
+            <li>Find the texture you want to replace. (For this example, I will be doing an eye texture.) Note: Remember the eye textures are mirrored, so remember to space it correctly, so it doesn’t look off on the Mii.</li>
+            <p><img class="IMGTutorial" src="../img/common/facialfeatures2.png"></p>
+            <li>Find the texture that you want to replace the eye with and right click the name and select “Replace” or use Ctrl+R. (Be sure to resize your texture to 38x32, so that it can be replaced properly)</li>
+            <p><img class="IMGTutorial" src="../img/common/facialfeatures3.png"></p>
+            <li>Save the file by going to the top and selecting “Save” or using Ctrl+S. Compress the common.d folder into “common.carc” and then load your game. The custom texture should load in properly.</li>
             <p><img class="IMGTutorial" src="../img/common/guestmii4.png"></p>
         </ol>
+        <h3>How to edit models</h3>
+        <p><strong>This part is a work-in-progress, sorry.</strong></p>
     </body>
 </html>
