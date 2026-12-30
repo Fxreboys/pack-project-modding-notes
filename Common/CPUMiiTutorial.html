@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <title>Clothing Tutorial</title>
+        <link rel="stylesheet" href="ClothingTutorial.css">
+        <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    </head>
+    <body>
+        <div class="Home">
+        <a href="https://fxreboys.github.io/pack-project-modding-notes" target="_blank" class="Home">Home</a>
+        </div>
+        <div class="Common">
+        <a href="CommonTitle" target="_blank" class="Common">Common</a>
+        </div>
+        <div class="WiiSports">
+        <a href="WiiSports" target="_blank" class="SportsPack">Wii Sports</a>
+        </div>
+        <div class="WiiPlay">
+        <a href="WiiPlay" target="_blank" class="PartyPack">Wii Play</a>
+        </div>
+        <div class="WiiFit">
+        <a href="WiiFit" target="_blank" class="HealthPack">Wii Fit</a>
+        </div>
+        <div class="WiiSportsResort">
+        <a href="WiiSportsResort" target="_blank" class="Sports2">Wii Sports Resort</a>
+        </div>
+        <div class="WiiFitPlus">
+        <a href="WiiFitPlus" target="_blank" class="ExtraBalance">Wii Fit Plus</a>
+        </div>
+        <div class="WiiSportsResortBundle">
+        <a href="WiiSportsResortBundle" target="_blank" class="Doubles">Wii Sports + Wii Sports Resort</a>
+        </div>
+        <div class="WiiParty">
+        <a href="WiiParty" target="_blank" class="PartyPlus">Wii Party</a>
+        </div>
+        <div class="WiiPlayMotion">
+        <a href="WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
+        </div>
+        </button>
+        <h1>How To Edit Different Types of Mii Files</h1>
+        <p>Mii files used for CPUs will usually be stored in the” ___Static” or “rfl” folder. For this tutorial, you want to be using HxD as your hex editor.</p>
+        <h3>How to edit .rcd files</h3>
+        <p><em>.rcd files are only used in Wii Sports.</em></p>
+        <ol>
+            <li>Locate the CPU Mii you want to edit (Mii files located in SportsStatic) and insert the Mii file into HxD.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii1.png"></p>
+            <li>Get the Mii file that you want to change to and insert it into HxD as well. Press Ctrl+A to select everything and Ctrl+C to copy everything. Switch to the Mii file you want to edit and press Ctrl+A then Ctrl+V to overwrite the data.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii2.png"></p>
+            <p><img class="IMGTutorial" src="../img/common/cpumii3.png"></p>
+            <li>Save the Mii file and save the common.carc file.</li>
+            <li>Load Wii Sports and your mii should load in. (Note: the Mii name will not show up as they are stored in sports_message.bmg)</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii4.png"></p>
+        </ol>
+        <h3>How to edit .rsd files</h3>
+        <ol>
+            <li>Locate the CPU Mii you want to edit, in this case, I will go to HealthStatic because I am using Wii Fit for this demonstration, and insert the Mii file into HxD.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii5.png"></p>
+            <li>Get the Mii file that you want to change to and insert it into HxD as well. Press Ctrl+A to select everything and Ctrl+C to copy everything. Switch to the Mii file you want to edit and press Ctrl+A then Ctrl+V to overwrite the data.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii6.png"></p>
+            <li>Go to Analysis, then Checksums.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii7.png"></p>
+            <li>Go to Custom CRC and set the bit width to 16, and then select Custom CRC (16-bit).</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii8.png"></p>
+            <li>Write the checksum value at 0x4A of the mii file.</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii9.png"></p>
+            <li>Save the Mii file and save the common.carc file.</li>
+            <li>Boot up the game and your mii should load in. (Note: the Mii name will not show up as they are stored in message.bmg)</li>
+            <p><img class="IMGTutorial" src="../img/common/cpumii10.png"></p>
+            <li>If you delete the last four digits in any .rsd file, the Mii will always be randomly generated.</li>
+            <h3>1st Test</h3>
+            <p><img class="IMGTutorial" src="../img/common/cpumii11.png"></p>
+            <h3>2nd Test</h3>
+            <p><img class="IMGTutorial" src="../img/common/cpumii12.png"></p>
+        </ol>
+        <h3>How to edit .bin.lz files</h3>
+        <p>The file format is exactly the same as .rsd files, but all of mii files are compressed down into one .bin file. Unlike other formats, this one can support more than 100 mii files.<br>
+        The steps are the same as editing .rsd files in this one, but you will have to use MSBT Editor Reloaded to decompress and compress the .lz file.</p>
+        <p>This, along with other helpful tools for modding files in these games can be found <a href="https://docs.google.com/document/u/0/d/1zsRgk2wSosPvZWnb95B3nZDMIr6x53CEwg0yB_3beNs/edit">here.</a></p>
+    </body>
+</html>
