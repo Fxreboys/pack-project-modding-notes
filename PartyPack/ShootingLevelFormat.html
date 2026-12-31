@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title>Wii Play - Shooting Range Stage Format</title>
+        <link rel="stylesheet" href="ShootingLevelFormat.css">
+        <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    </head>
+    <body>
+        <div class="Home">
+        <a href="https://fxreboys.github.io/pack-project-modding-notes" target="_blank" class="Home">Home</a>
+        </div>
+        <div class="Common">
+        <a href="../CommonTitle" target="_blank" class="Common">Common</a>
+        </div>
+        <div class="WiiSports">
+        <a href="../WiiSports" target="_blank" class="SportsPack">Wii Sports</a>
+        </div>
+        <div class="WiiPlay">
+        <a href="../WiiPlay" target="_blank" class="PartyPack">Wii Play</a>
+        </div>
+        <div class="WiiFit">
+        <a href="../WiiFit" target="_blank" class="HealthPack">Wii Fit</a>
+        </div>
+        <div class="WiiSportsResort">
+        <a href="../WiiSportsResort" target="_blank" class="Sports2">Wii Sports Resort</a>
+        </div>
+        <div class="WiiFitPlus">
+        <a href="../WiiFitPlus" target="_blank" class="ExtraBalance">Wii Fit Plus</a>
+        </div
+        <div class="WiiSportsResortBundle">
+        <a href="../WiiSportsResortBundle" target="_blank" class="Doubles">Wii Sports + Wii Sports Resort</a>
+        </div>
+        <div class="WiiParty">
+        <a href="../WiiParty" target="_blank" class="PartyPlus">Wii Party</a>
+        </div>
+        <div class="WiiPlayMotion">
+        <a href="../WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
+        </div>
+        </button>
+        <h1>Wii Play - Shooting Range Stage Format</h1>
+        <p><em>Located in the game's main.dol (sys/main.dol)</em></p>
+        <p>This is how the game stores Shooting Range's stages.</p>
+        <p><strong>Spawn Type Values [0x8023E544]:</strong></p>
+        <p>0: clay pigeon<br>
+        1: UFO<br>
+        2: balloon<br>
+        3: target<br>
+        4: duck<br>
+        5: can<br>
+        6: Mii</p>
+        <p><strong>Wave Type &lt;wave initialization routine, wave update routine&gt;</strong></p>
+        <p>0: balloons (Level 1) &lt;0x80249230, 0x80248138&gt;
+        1: balloons <strong>[Unused]</strong> &lt;0x8024921C, 0x80247F30&gt;
+        2: targets (Level 2) &lt;0x80249128, 0x80246FB4&gt;
+        3: clay pigeons (Level 3) &lt;0x8024910C, 0x80246D80&gt;
+        4: clay pigeons <strong>[Unused]</strong> &lt;0x802490F8, 0x80246CB4&gt;
+        5: UFOs (Level 6) <strong>[Unused]</strong> &lt;0x80249098, 0x80246900&gt;
+        6: UFOs (Level 5) &lt;0x80248FFC, 0x802464A8&gt;
+        7: ducks (Level 7) <strong>[Unused]</strong> &lt;0x80248F80, 0x8024618C&gt;
+        8: ducks (intro cutscene) &lt;0x80248F6C, 0x80245BD4&gt;
+        9: cans (Level 4) &lt;0x80248F14, 0x80245644&gt;</p>
+        <p><strong>Level Spawn Data &lt;Wave Type, Ammo Count [unused], wave size (usually overridden), NO. of targets (?), wave count&gt; [0x8024ADE8]:</strong></p>
+        <p>1: &lt;0, 10, 2, 7, 3&gt;
+        2: &lt;2, 10, 13, 60, 5&gt;
+        3: &lt;3, 10, 8, 22, 1&gt;
+        4: &lt;9, 10, 1, 7, 3&gt;
+        5: &lt;6, 10, 1, 4, 4&gt;
+        6: &lt;5, 10, 2, 16, 4&gt;
+        7: &lt;7, 10, 1, 10, 4&gt;</p>
+        <p>(credit to GibHaltmannKill and Kiwi_dev for this information)</p>
+    </body>
+</html>
