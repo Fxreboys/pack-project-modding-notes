@@ -1,1 +1,176 @@
-
+<html>
+    <head>
+        <title>Wii Play - wanted_leveltable.bin</title>
+        <link rel="stylesheet" href="wanted_leveltable.css">
+        <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    </head>
+    <body>
+        <div class="Home">
+        <a href="https://fxreboys.github.io/pack-project-modding-notes" target="_blank" class="Home">Home</a>
+        </div>
+        <div class="Common">
+        <a href="../CommonTitle" target="_blank" class="Common">Common</a>
+        </div>
+        <div class="WiiSports">
+        <a href="../WiiSports" target="_blank" class="SportsPack">Wii Sports</a>
+        </div>
+        <div class="WiiPlay">
+        <a href="../WiiPlay" target="_blank" class="PartyPack">Wii Play</a>
+        </div>
+        <div class="WiiFit">
+        <a href="../WiiFit" target="_blank" class="HealthPack">Wii Fit</a>
+        </div>
+        <div class="WiiSportsResort">
+        <a href="../WiiSportsResort" target="_blank" class="Sports2">Wii Sports Resort</a>
+        </div>
+        <div class="WiiFitPlus">
+        <a href="../WiiFitPlus" target="_blank" class="ExtraBalance">Wii Fit Plus</a>
+        </div
+        <div class="WiiSportsResortBundle">
+        <a href="../WiiSportsResortBundle" target="_blank" class="Doubles">Wii Sports + Wii Sports Resort</a>
+        </div>
+        <div class="WiiParty">
+        <a href="../WiiParty" target="_blank" class="PartyPlus">Wii Party</a>
+        </div>
+        <div class="WiiPlayMotion">
+        <a href="../WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
+        </div>
+        </button>
+        <h1>Wii Play - Find Mii Level Decompilation</h1>
+        <p><em>Located in Common/RPWlyScene/common.carc/wanted_leveltable.bin</em></p>
+        <p>This file contains all of the stages and their parameters for Find Mii.</p>
+        <p>You will need Wiimms SZS Toolset and HxD (or any hex editor of your choice for this) You can find these on this <a href="https://docs.google.com/document/d/1zsRgk2wSosPvZWnb95B3nZDMIr6x53CEwg0yB_3beNs/edit?usp=drive_link">google doc.</a></p>
+        <h2>Level Decompilation</h2>
+        <h3>Level Data Example</h3>
+        <p><mark style="background color: #5dff54; color: black;">00 00 00 1B 00 00 00 01 00 00 00 0E 00 00 00 03<br> 
+        C3 48 00 00 C3 48 00 00 C2 48 00 00 41 10 00 00<br>
+        41 70 00 00 42 B4 00 00 3F C0 00 00 40 00 00 00<br>
+        40 40 00 00 3F 80 00 00 3E CC CC CD 40 A0 00 00</mark></p>
+        <p><img class="IMGExample" src="../img/partypack/leveltable_ex.png"></p>
+        <p>No. of Miis: 27<br>
+        Mii Behavior: Looking around<br>
+        Clear Condition: "Find the sleepyhead!"<br>
+        Stage: Tennis Bleachers<br>
+        Dark effect enabled</p>
+        <p>(Credit to cyndifusic for helping me find out what Word 1-6 & 8-11 does, as well as kiwi_dev for already documenting all of this already :P, so all of the variable names come from him)</p>
+        <h3>Byte Deconstruction</h3>
+        <p><strong>miiNum</strong><br>
+        Word 1 (0x0) is the number of Miis that are in that level.</p>
+        <p><strong>behavior</strong><br>
+        Word 2 (0x4) triggers the Miis' action. (i.e. standing or walking)</p>
+        <p><strong>goal</strong><br>
+        Word 3 (0x8) is the clear condition. (i.e. "Find 2 look-alikes!")</p>
+        <p><strong>field</strong><br>
+        Word 4 (0xC) is the location the level takes place. (i.e. crosswalk or escalators)</p>
+        <p><strong>zoomMin</strong><br>
+        Word 5 (0x10) is the camera’s maximum distance.</p>
+        <p><strong>zoomMax</strong><br>
+        Word 6 (0x14) is the camera’s minimum distance.</p>
+        <p><strong>baseZ</strong><br>
+        Word 7 (0x18) is the z-position offset for the camera.</p>
+        <p><strong>width</strong><br>
+        Word 8 (0x1C) is the max horizontal distance boundary for the Miis.</p>
+        <p><strong>height</strong><br>
+        Word 9 (0x20) is the max vertical distance boundary for the Miis.</p>
+        <p><strong>darkZ</strong><br>
+        Word 10 (0x24) toggles the dark level effect, as well as the size of the area of darkness. [dark only]</p>
+        <p><strong>hoverScale</strong><br>
+        Word 11 (0x28) is the max Mii head size. (when you hover your cursor over a Mii)</p>
+        <p><strong>spotLightX</strong><br>
+        Word 12 (0x2C) is the size of the spotlight projection on the ground. (x-axis) [dark only]</p>
+        <p><strong>spotLightY</strong><br>
+        WWord 13 (0x30) is the size of the spotlight projection on the ground. (y-axis) [dark only]</p>
+        <p><strong>spotLightZ</strong><br>
+        Word 14 (0x34) is the size of the spotlight projection on the ground. (z-axis) [dark only]</p>
+        <p><strong>spotLightOffsetX</strong><br>
+        Word 15 (0x38)  is the offset of the spotlight projection from the ground. (x-axis) [dark only]</p>
+        <p><strong>spotLightOffsetY</strong><br>
+        Word 16 (0x3C) is unknown. (y-axis)</p>
+        <hr>
+        <h3>Byte Values</h3>
+        <p><strong>Word 1 - miiNum</strong></p>
+        <p>0x0 can be 0x0-0x64 Miis (0-100 Miis)<br>
+        (Some levels may have a limit to how many Miis are in that level, especially if the level is a small one.)</p>
+        <p><strong>Word 2 - behavior</strong></p>
+        <p>0x4 is as follows:</p>
+        <p>0x0 standing <strong>[RP_WLY_BHV_IDLE]</strong><br>
+          0x1 looking around (for odd mii out: looking around in sync to sounds) <strong>[RP_WLY_BHV_LOOK]</strong><br>
+          0x2 walking towards the camera while staring at it (or swimming in water levels) <strong>[RP_WLY_BHV_WALK]</strong><br>
+          0x3 standing and looking around in scattered positions (can also work for odd mii out; looking) <strong>[RP_WLY_BHV_RNDLOOK]</strong><br>
+          0x4 walking diagonally (or swimming in water levels) <strong>[RP_WLY_BHV_RNDWALK]</strong><br>
+          0x5 floating in space <strong>[RP_WLY_BHV_SPACE]</strong><br>
+          0x6 waiting, then walking (odd mii out) <strong>[RP_WLY_BHV_GROUPWALK]</strong><br>
+          0x7 waiting, then jogging (odd mii out) <strong>[Unused] [RP_WLY_BHV_GROUPJOG]</strong><br>
+          0x8+ clumping together in one spot (makes it impossible to beat) <strong>[RP_WLY_BHV_MAX]</strong></p><br>
+        <p><strong>Word 3 - goal</strong></p>
+        <p>0x8 is as follows:</p>
+        <p>0x0 is "Find this Mii!" (includes mii parade miis) <strong>[Unused] [RP_WLY_GOAL_THISMII_NODB]</strong><br>
+        0x1 is "Find 2 look-alikes!" <strong>[RP_WLY_GOAL_ALIKE_2]</strong><br>
+        0x2 is "Find 3 look-alikes!" <strong>[RP_WLY_GOAL_ALIKE_3]</strong><br>
+        0x3 is "Find 4 look-alikes!" <strong>[RP_WLY_GOAL_ALIKE_4]</strong><br>
+        0x4 is "Find 5 look-alikes!" <strong>[RP_WLY_GOAL_ALIKE_5]</strong><br>
+        0x5 is unused. <strong>[RP_WLY_GOAL_ODDFACE]</strong><br>
+        0x6 is "Pick a favorite!" <strong>[RP_WLY_GOAL_PICKFAVORITE]</strong><br>
+        0x7 is "Find your favorite!" <strong>[RP_WLY_GOAL_FINDFAVORITE]</strong><br>
+        0x8 is "Find this Mii!" (mii plaza miis only) <strong>[RP_WLY_GOAL_THISMII]</strong><br>
+        0x9 is "Find the odd Mii out!" (looking) <strong>[Unused] [RP_WLY_GOAL_ODDLOOK_1]<br>
+        0xA is "Find 2 odd Miis out!" <strong>[RP_WLY_GOAL_ODDLOOK_2]</strong><br>
+        0xB is "Find 3 odd Miis out!" <strong>[RP_WLY_GOAL_ODDLOOK_3]</strong><br>
+        0xC is "Find the fastest Mii!" (jogging) <strong>[RP_WLY_GOAL_FASTEST_EASY]</strong><br>
+        0xD is "Find the fastest Mii!" (sprinting) <strong>[RP_WLY_GOAL_FASTEST_HARD]</strong><br>
+        0xE is "Find the sleepyhead!" <strong>[RP_WLY_GOAL_SLEEPYHEAD_1]</strong><br>
+        0xF is "Find 2 sleepyheads!" <strong>[RP_WLY_GOAL_SLEEPHEAD_2]</strong><br>
+        0x10 is "Find 3 sleepyheads!" <strong>[RP_WLY_GOAL_SLEEPYHEAD_3]</strong><br>
+        0x11 is "Find the insomniac!" <strong>[Unused] [RP_WLY_GOAL_INSOMNIAC_1]</strong><br>
+        0x12 is "Find 2 insomniacs!" <strong>[Unused] [RP_WLY_GOAL_INSOMNIAC_2]</strong><br>
+        0x13 is "Find 3 insomniacs!" <strong>[Unused] [RP_WLY_GOAL_INSOMNIAC_3]</strong><br>
+        0x14 is "Find the odd Mii out!" (walking) <strong>[RP_WLY_GOAL_ODDLOOK]</strong><br>
+        0x15 is "Find the Mii you're using!" <strong>[RP_WLY_GOAL_YOURMII]</strong><br>
+        0x16 is "Find the Miis you're using!" (2P) <strong>[RP_WLY_GOAL_YOURMIIS]</strong><br></p>
+        <p><strong>Word 4 - field</strong></p>
+        <p>0xC is as follows:</p>
+        <p>0x0 is Crosswalks <strong>[RP_WLY_FLD_CROSSROAD]</strong><br>
+        0x1 is Water <strong>[RP_WLY_FLD_WATER]</strong><br>
+        0x2 is Space <strong>[RP_WLY_FLD_SPACE]</strong><br>
+        0x3 is Tennis Bleachers <strong>[RP_WLY_FLD_TENNIS]</strong>
+        0x4 is Escalators <strong>[RP_WLY_FLD_ESCALATOR]</strong></p>
+        <hr>
+        <h3>Extra Notes</h3>
+        <p><strong>Behaviors</strong></p>
+        <ul>
+          <li>Behavior <strong>RP_WLY_BHV_GROUPWALK</strong> and <strong>RP_WLY_BHV_GROUPJOG</strong> will always have a max limit of 4 rows of Miis.</li>
+          <li>If any other condition is used on <strong>RP_WLY_BHV_GROUPWALK</strong> and <strong>RP_WLY_BHV_GROUPJOG</strong> (except <strong>RP_WLY_GOAL_ODDLOOK</strong>), the correct Mii(s) will still sway opposite from the rest of the Miis.</li>
+          <li>Any behavior that isn’t <strong>RP_WLY_BHV_IDLE</strong>, <strong>RP_WLY_BHV_LOOK</strong> or <strong>RP_WLY_BHV_RNDLOOK</strong> will default to condition 0x0.</li>
+        </ul>
+        <p><strong>Conditions</strong></p>
+        <ul>
+          <li><strong>RP_WLY_GOAL_ODDFACE</strong> is like <strong>RP_WLY_GOAL_ODDLOOK_1</strong> (find the odd mii out; looking), but none of the miis' heads are moving.</li>
+          <li>Interestingly, the clear conditions' byte values correlate with the last digit of the message.bmg IDs.</li>
+          <li>If <strong>RP_WLY_GOAL_YOURMIIS</strong> is used in a 1P level, the other Mii will be a random Guest Mii.</li>
+          <li>If <strong>RP_WLY_GOAL_YOURMII</strong> is used in a 2P level, only the 1P Mii will be used.</li>
+          <li>If <strong>RP_WLY_GOAL_FINDFAVORITE</strong> is used without <strong>RP_WLY_GOAL_PICKFAVORITE</strong> before it, the game will crash.</li>
+          <li><strong>RP_WLY_GOAL_FASTEST_HARD</strong> does not work on Water levels, all of the Miis will be the same speed.</li>
+        </ul>
+        <p><strong>Locations</strong></p>
+        <ul>
+          <li>Escalator levels have a maximum limit of 41 Miis, after that it will start to overlap Miis, which will also crash the game.</li>
+          <li>Each correct Mii in Escalator levels will be separate in each row; however in <strong>RP_WLY_GOAL_ALIKE_4</strong> and <strong>RP_WLY_GOAL_ALIKE_5</strong>, there will be at least 2 or even 3 Miis in one row.</li>
+          <li>Escalator levels will not do clear conditions 0x5, 0x8-0x13.</li>
+          <li><strong>height</strong> is locked to 6.25 on the Tennis Bleachers.</li>
+        </ul>
+        <p><strong>Dark Levels</strong></p>
+        <ul>
+          <li>Dark levels <strong>cannot</strong> use clear conditions that have more than 2 correct Miis, or else the game will crash after clearing the stage.</li>
+          <li>Dark water levels will crash the game. (Only when you clear the level, for some reason)</li>
+          <li>If <strong>darkZ</strong> is set 0, the spotlight is disabled.</li>
+        </ul>
+        <p><strong>Other</strong></p>
+        <ul>
+          <li>The game will crash if the <strong>miiNum</strong> is set to anything over 0x64 (100). If on a real console, the max number is lower.</li>
+          <li>The <strong>width</strong> and <strong>height</strong> of each stage is automatically adjusted for widescreen.</li>
+          <li>If <strong>zoomMin</strong> and <strong>zoomMax</strong> are set to the same values, the zooming feature is disabled.</li>
+          <li>If a level is too small for the <strong>miiNum</strong> that was specified for that level, only a certain amount of Miis will be loaded in.</li>
+          <li>There is a failsafe that always loads in the correct Mii(s). Exceptions are if a condition like <strong>RP_WLY_GOAL_ALIKE_5</strong> is set and the <strong>miiNum</strong> is set to 4, making the level impossible to beat.</li>
+        </ul>
+    </body>
+</html>
