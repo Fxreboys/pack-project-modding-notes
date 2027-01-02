@@ -1,0 +1,123 @@
+<html>
+    <head>
+        <title>Wii Sports Resort - WS2_arc_island.pmp</title>
+        <link rel="stylesheet" href="WS2_arc_island.css">
+        <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    </head>
+    <body>
+        <div class="Home">
+        <a href="https://fxreboys.github.io/pack-project-modding-notes" target="_blank" class="Home">Home</a>
+        </div>
+        <div class="Common">
+        <a href="../CommonTitle" target="_blank" class="Common">Common</a>
+        </div>
+        <div class="WiiSports">
+        <a href="../WiiSports" target="_blank" class="SportsPack">Wii Sports</a>
+        </div>
+        <div class="WiiPlay">
+        <a href="../WiiPlay" target="_blank" class="PartyPack">Wii Play</a>
+        </div>
+        <div class="WiiFit">
+        <a href="../WiiFit" target="_blank" class="HealthPack">Wii Fit</a>
+        </div>
+        <div class="WiiSportsResort">
+        <a href="../WiiSportsResort" target="_blank" class="Sports2">Wii Sports Resort</a>
+        </div>
+        <div class="WiiFitPlus">
+        <a href="../WiiFitPlus" target="_blank" class="ExtraBalance">Wii Fit Plus</a>
+        </div
+        <div class="WiiSportsResortBundle">
+        <a href="../WiiSportsResortBundle" target="_blank" class="Doubles">Wii Sports + Wii Sports Resort</a>
+        </div>
+        <div class="WiiParty">
+        <a href="../WiiParty" target="_blank" class="PartyPlus">Wii Party</a>
+        </div>
+        <div class="WiiPlayMotion">
+        <a href="../WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
+        </div>
+        </button>
+        <h1>Wii Sports Resort - WS2_arc_island.pmp Object Values</h1>
+        <p><em>Located in Common/ArcScene/common.carc/WS2_arc_island.pmp</em></p>
+        <p>If you haven’t already, download Wii Modding Tools from this <a href="https://docs.google.com/document/d/1zsRgk2wSosPvZWnb95B3nZDMIr6x53CEwg0yB_3beNs/edit?usp=sharing">google doc</a>, as they will be important in this.</p>
+        <p>All of these are in Group 0x0008.</p>
+        <h2>Object Values</h2>
+        <p>0x0000 - Target<br>
+        0x0001 - Player Position<br>
+        0x0002 - Wooden Board<br>
+        0x0003 - Secret Target</p>
+        <h2>Additional Parameters for Objects</h2>
+        <h3>0x0000 - Target</h3>
+        <p>0x1 - Stage ID</p>
+        <p>01 - Unused<br>
+        02 - Unused<br>
+        03 - Beginner (Final Stage)<br>
+        04 - Expert (Final Stage)<br>
+        05 - Unused<br>
+        06 - <strong>[does not exist]</strong><br>
+        07 - Unused<br>
+        08 - Unused<br>
+        09 - Intermediate (Stage 2)<br>
+        10 - Unused<br>
+        11 - Beginner (Stage 1)<br>
+        12 - Beginner (Stage 3)<br>
+        13 - Intermediate (Final Stage)<br>
+        14 - Unused<br>
+        15 - Unused<br>
+        16 - Unused<br>
+        17 - Expert (Stage 1)<br>
+        18 - Unused<br>
+        19 - Unused<br>
+        20 - Unused<br>
+        21 - Unused<br>
+        22 - Expert (Stage 2)<br>
+        23 - Unused<br>
+        24 - Beginner (Stage 2)<br>
+        25 - Unused<br>
+        26 - Unused<br>
+        27 - Unused<br>
+        28 - Unused<br>
+        29 - Unused<br>
+        30 - Unused<br>
+        31 - Intermediate (Stage 1)<br>
+        32 - Intermediate (Stage 3)<br>
+        33 - Unused<br>
+        34 - Unused<br>
+        35 - Expert (Stage 3)<br>
+        36 - Unused<br>
+        37 - Unused<br>
+        47 - Unused<br>
+        48 - Unused<br>
+        49 - Unused</p>
+        <p><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTV42QTQ0pExT2Ig85zljo4cpUZBTGPvME61XqbRfUU5gPvLdga0U5i1vIwiJ3Ko1z_CeJVmVakcBsF/pubhtml">More details on stages</a></p>
+        <p>0x3 - Toggles whether target moves or not</p>
+        <p>00 - off<br>
+        01 - on<br>
+        02 - target moves faster</p>
+        <h3>0x0001 - Player Position</h3>
+        <p>0x1 - Stage ID</p>
+        <p>0x3 - Toggles yard markers</p>
+        <p>00 - on<br>
+        01 - off</p>
+        <h3>0x0002 - Wooden Board</h3>
+        <p>0x1 - Stage ID</p>
+        <p>0x3 - Changes the wood size</p>
+        <p>00 - removes the wood<br>
+        01 - 1m x 1m<br>
+        02 - 1m x 1m but doesn’t have one on the bottom<br>
+        03 - 1m x 2m</p>
+        <h3>0x0003 - Secret Target</h3>
+        <p>0x1 - Stage ID</p>
+        <p>0x3 - Fruit ID (determines what fruit/object it is)</p>
+        <p>00 - Melon<br>
+        01 - Orange<br>
+        02 - Watermelon<br>
+        03 - Cake<br>
+        04 - Bread<br>
+        05 - Clock</p>
+        <h2>Notes</h2>
+        <ul>
+          <li>Whether a stage has volcano lighting is determined by its location and difficulty (which seems to be random)</li>
+          <li>If that stage has volcano lighting, the stages after it will also have the same lighting.</li>
+        </ul>
+    </body>
+</html>
