@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Wii Fit - staff_credit_anm.bin</title>
+        <link rel="stylesheet" href="staff_credit_anm.css">
+        <link rel="icon" type="image/x-icon" href="../img/favicon.ico">
+    </head>
+    <body>
+        <div class="Home">
+        <a href="https://fxreboys.github.io/pack-project-modding-notes" target="_blank" class="Home">Home</a>
+        </div>
+        <div class="Common">
+        <a href="../CommonTitle" target="_blank" class="Common">Common</a>
+        </div>
+        <div class="WiiSports">
+        <a href="../WiiSports" target="_blank" class="SportsPack">Wii Sports</a>
+        </div>
+        <div class="WiiPlay">
+        <a href="../WiiPlay" target="_blank" class="PartyPack">Wii Play</a>
+        </div>
+        <div class="WiiFit">
+        <a href="../WiiFit" target="_blank" class="HealthPack">Wii Fit</a>
+        </div>
+        <div class="WiiSportsResort">
+        <a href="../WiiSportsResort" target="_blank" class="Sports2">Wii Sports Resort</a>
+        </div>
+        <div class="WiiFitPlus">
+        <a href="../WiiFitPlus" target="_blank" class="ExtraBalance">Wii Fit Plus</a>
+        </div
+        <div class="WiiSportsResortBundle">
+        <a href="../WiiSportsResortBundle" target="_blank" class="Doubles">Wii Sports + Wii Sports Resort</a>
+        </div>
+        <div class="WiiParty">
+        <a href="../WiiParty" target="_blank" class="PartyPlus">Wii Party</a>
+        </div>
+        <div class="WiiPlayMotion">
+        <a href="../WiiPlayMotion" target="_blank" class="Chanpon">Wii Play: Motion</a>
+        </div>
+        </button>
+        <h1>Wii Fit - staff_credit_anm.bin Decompilation</h1>
+        <p><em>Located in Common/RPHealthMenu/common.carc/staff_credit_anm.bin (Stage/RPHealthMenu/Credit.carc/staff_credit_anm.bin in Wii Fit Plus)</em></p>
+        <p>This file contains all of the stages and their parameters for Find Mii.</p>
+        <p>You will need Wiimms SZS Toolset and HxD (or any hex editor of your choice for this) You can find these on this <a href="https://docs.google.com/document/d/1zsRgk2wSosPvZWnb95B3nZDMIr6x53CEwg0yB_3beNs/edit?usp=drive_link">google doc.</a></p>
+        <h2>Decompilation</h2>
+        <h3>Data Example</h3>
+        <p><mark style="background color: #5dff54; color: black;">44 18 80 00 45 D1 B0 00 45 05 70 00 45 D1 B0 00<br> 
+        45 64 C0 00 45 D1 B0 00 45 A2 08 00 45 D1 B0 00<br>
+        45 D4 D0 00 46 3B 80 00 00 00 00 0F 00 00 00 0A<br>
+        00 00 00 14 00 00 00 1E 00 00 00 01 00 00 00 03</mark></p>
+        <p>(The first 10 words are frame counters in floating-point.)</p>
+        <h3>Byte Deconstruction</h3>
+        <p>0x0 is the fade in for the first Mii. (Running on treadmill)</p>
+        <p>0x4 is the fade out for the first Mii. (Running on treadmill)</p>
+        <p>0x8 is the fade in for the second Mii. (Single-Leg Extension)</p>
+        <p>0xC is the fade out for the second Mii. (Single-Leg Extension)</p>
+        <p>0x10 is the fade in for the third Mii. (Dance Pose)</p>
+        <p>0x14 is the fade out for the third Mii. (Dance Pose)</p>
+        <p>0x18 is the fade in for the last Mii. (Boxing)</p>
+        <p>0x1C is the fade out for the last Mii. (Boxing)</p>
+        <p>0x20 is the animation start for the Balance Board.</p>
+        <p>0x24 is the animation end for the Balance Board.</p>
+        <p>0x28 is unknown.</p>
+        <p>0x2C is unknown.</p>
+        <p>0x30 is unknown.</p>
+        <p>0x34 is unknown.</p>
+        <p>0x38 is unknown.</p>
+        <p>0x3C is unknown.</p>
+    </body>
+</html>
